@@ -4,37 +4,4 @@
 
 ### Model
 
-![Alt text](https://g.gravizo.com/g?
-/**
-*@opt all
-**/
-class Resource {
-  public String name;
-  public String code;
-  public String position;
-  public Boolean active;
-}
-/**
-*@opt all
-**/
-class Project {
-  public String name;
-  public String nickname;
-  public String description;
-  public String code;
-  public String status;
-  public String entity;
-  public String team;
-  public Date start_date;
-  public Date end_date;
-}
-/**
-*@opt all
-**/
-class Allocation {
-  public Project project;
-  public Resource resource;
-  public Date start_date;
-  public Date end_date;
-}
-)
+![Alt text](http://g.gravizo.com/svg?@startuml;%20class%20ResourceSchema%20{;%20+String%20name;%20+String%20code;%20+String%20position;%20+Boolean%20active;%20}%20class%20ProjectSchema%20{;%20+String%20name;%20+String%20nickname;%20+String%20description;%20+String%20code;%20+String%20status;%20+String%20entity;%20+String%20team;%20+Date%20start_date;%20+Date%20end_date;%20};%20class%20AllocationSchema%20{;%20+Resource%20resource;%20+Project%20project;%20+Date%20start_date;%20+Date%20end_date;%20+Number%20hours;%20};%20ResourceSchema%20--%20AllocationSchema;%20AllocationSchema%20--%20ProjectSchema;%20@enduml;)
